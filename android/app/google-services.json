@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275910347189",
+    "project_id": "nomou-a96e7",
+    "storage_bucket": "nomou-a96e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275910347189:android:55290802450c9dc14cb1fc",
+        "android_client_info": {
+          "package_name": "com.project.nomou"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOb3h6Li4ErIw0eTljDFQSO0GjT7F-Gr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
